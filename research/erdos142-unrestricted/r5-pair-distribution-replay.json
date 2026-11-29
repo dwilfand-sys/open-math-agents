@@ -1,0 +1,22 @@
+[
+  {
+    "N": 117,
+    "K": 69,
+    "pair_matrices": 1,
+    "branch_window_inequalities": 4185090,
+    "explicit_group_outcomes": 216,
+    "exact_distribution_reconstruction": true,
+    "maximum_conditional_top_k_mass": "35455985/846144",
+    "all_checks_passed": true
+  },
+  {
+    "N": 118,
+    "K": 70,
+    "pair_matrices": 1,
+    "branch_window_inequalities": 4306292,
+    "explicit_group_outcomes": 900,
+    "exact_distribution_reconstruction": true,
+    "maximum_conditional_top_k_mass": "2633525/60858",
+    "all_checks_passed": true
+  }
+]
