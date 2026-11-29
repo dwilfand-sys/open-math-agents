@@ -1,0 +1,13 @@
+[
+  {
+    "n": 118,
+    "windows": 1682,
+    "types": 1682,
+    "variables": 52142,
+    "equations": 33408,
+    "status": 0,
+    "seconds": 13.771294972997566,
+    "exact_rational_replay": false,
+    "numeric_max_residual": 1.2886913758336505e-13
+  }
+]

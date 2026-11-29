@@ -1,0 +1,10 @@
+[
+  {
+    "n": 117,
+    "windows": 1653,
+    "types": 37,
+    "shared_subset_comparisons": 26161,
+    "distinct_triples": 10146,
+    "all_checks_passed": true
+  }
+]
