@@ -1,0 +1,1454 @@
+[
+  {
+    "k": 4,
+    "n": 10,
+    "candidate_pairs_tested": 16,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        4,
+        7
+      ]
+    ],
+    "valid_two_hole_sets": [
+      [
+        4,
+        7
+      ]
+    ],
+    "formula_value": 8
+  },
+  {
+    "k": 6,
+    "n": 16,
+    "candidate_pairs_tested": 36,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        6,
+        11
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 13
+  },
+  {
+    "k": 8,
+    "n": 22,
+    "candidate_pairs_tested": 64,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        8,
+        15
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 19
+  },
+  {
+    "k": 10,
+    "n": 28,
+    "candidate_pairs_tested": 100,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        10,
+        19
+      ]
+    ],
+    "valid_two_hole_sets": [
+      [
+        10,
+        19
+      ]
+    ],
+    "formula_value": 26
+  },
+  {
+    "k": 12,
+    "n": 34,
+    "candidate_pairs_tested": 144,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        12,
+        23
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 31
+  },
+  {
+    "k": 14,
+    "n": 40,
+    "candidate_pairs_tested": 196,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        14,
+        27
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 37
+  },
+  {
+    "k": 16,
+    "n": 46,
+    "candidate_pairs_tested": 256,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        16,
+        31
+      ]
+    ],
+    "valid_two_hole_sets": [
+      [
+        16,
+        31
+      ]
+    ],
+    "formula_value": 44
+  },
+  {
+    "k": 18,
+    "n": 52,
+    "candidate_pairs_tested": 324,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        18,
+        35
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 49
+  },
+  {
+    "k": 20,
+    "n": 58,
+    "candidate_pairs_tested": 400,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        20,
+        39
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 55
+  },
+  {
+    "k": 22,
+    "n": 64,
+    "candidate_pairs_tested": 484,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        22,
+        43
+      ]
+    ],
+    "valid_two_hole_sets": [
+      [
+        22,
+        43
+      ]
+    ],
+    "formula_value": 62
+  },
+  {
+    "k": 24,
+    "n": 70,
+    "candidate_pairs_tested": 576,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        24,
+        47
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 67
+  },
+  {
+    "k": 26,
+    "n": 76,
+    "candidate_pairs_tested": 676,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        26,
+        51
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 73
+  },
+  {
+    "k": 28,
+    "n": 82,
+    "candidate_pairs_tested": 784,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        28,
+        55
+      ]
+    ],
+    "valid_two_hole_sets": [
+      [
+        28,
+        55
+      ]
+    ],
+    "formula_value": 80
+  },
+  {
+    "k": 30,
+    "n": 88,
+    "candidate_pairs_tested": 900,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        30,
+        59
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 85
+  },
+  {
+    "k": 32,
+    "n": 94,
+    "candidate_pairs_tested": 1024,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        32,
+        63
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 91
+  },
+  {
+    "k": 34,
+    "n": 100,
+    "candidate_pairs_tested": 1156,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        34,
+        67
+      ]
+    ],
+    "valid_two_hole_sets": [
+      [
+        34,
+        67
+      ]
+    ],
+    "formula_value": 98
+  },
+  {
+    "k": 36,
+    "n": 106,
+    "candidate_pairs_tested": 1296,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        36,
+        71
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 103
+  },
+  {
+    "k": 38,
+    "n": 112,
+    "candidate_pairs_tested": 1444,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        38,
+        75
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 109
+  },
+  {
+    "k": 40,
+    "n": 118,
+    "candidate_pairs_tested": 1600,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        40,
+        79
+      ]
+    ],
+    "valid_two_hole_sets": [
+      [
+        40,
+        79
+      ]
+    ],
+    "formula_value": 116
+  },
+  {
+    "k": 42,
+    "n": 124,
+    "candidate_pairs_tested": 1764,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        42,
+        83
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 121
+  },
+  {
+    "k": 44,
+    "n": 130,
+    "candidate_pairs_tested": 1936,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        44,
+        87
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 127
+  },
+  {
+    "k": 46,
+    "n": 136,
+    "candidate_pairs_tested": 2116,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        46,
+        91
+      ]
+    ],
+    "valid_two_hole_sets": [
+      [
+        46,
+        91
+      ]
+    ],
+    "formula_value": 134
+  },
+  {
+    "k": 48,
+    "n": 142,
+    "candidate_pairs_tested": 2304,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        48,
+        95
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 139
+  },
+  {
+    "k": 50,
+    "n": 148,
+    "candidate_pairs_tested": 2500,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        50,
+        99
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 145
+  },
+  {
+    "k": 52,
+    "n": 154,
+    "candidate_pairs_tested": 2704,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        52,
+        103
+      ]
+    ],
+    "valid_two_hole_sets": [
+      [
+        52,
+        103
+      ]
+    ],
+    "formula_value": 152
+  },
+  {
+    "k": 54,
+    "n": 160,
+    "candidate_pairs_tested": 2916,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        54,
+        107
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 157
+  },
+  {
+    "k": 56,
+    "n": 166,
+    "candidate_pairs_tested": 3136,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        56,
+        111
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 163
+  },
+  {
+    "k": 58,
+    "n": 172,
+    "candidate_pairs_tested": 3364,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        58,
+        115
+      ]
+    ],
+    "valid_two_hole_sets": [
+      [
+        58,
+        115
+      ]
+    ],
+    "formula_value": 170
+  },
+  {
+    "k": 60,
+    "n": 178,
+    "candidate_pairs_tested": 3600,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        60,
+        119
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 175
+  },
+  {
+    "k": 62,
+    "n": 184,
+    "candidate_pairs_tested": 3844,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        62,
+        123
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 181
+  },
+  {
+    "k": 64,
+    "n": 190,
+    "candidate_pairs_tested": 4096,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        64,
+        127
+      ]
+    ],
+    "valid_two_hole_sets": [
+      [
+        64,
+        127
+      ]
+    ],
+    "formula_value": 188
+  },
+  {
+    "k": 66,
+    "n": 196,
+    "candidate_pairs_tested": 4356,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        66,
+        131
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 193
+  },
+  {
+    "k": 68,
+    "n": 202,
+    "candidate_pairs_tested": 4624,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        68,
+        135
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 199
+  },
+  {
+    "k": 70,
+    "n": 208,
+    "candidate_pairs_tested": 4900,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        70,
+        139
+      ]
+    ],
+    "valid_two_hole_sets": [
+      [
+        70,
+        139
+      ]
+    ],
+    "formula_value": 206
+  },
+  {
+    "k": 72,
+    "n": 214,
+    "candidate_pairs_tested": 5184,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        72,
+        143
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 211
+  },
+  {
+    "k": 74,
+    "n": 220,
+    "candidate_pairs_tested": 5476,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        74,
+        147
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 217
+  },
+  {
+    "k": 76,
+    "n": 226,
+    "candidate_pairs_tested": 5776,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        76,
+        151
+      ]
+    ],
+    "valid_two_hole_sets": [
+      [
+        76,
+        151
+      ]
+    ],
+    "formula_value": 224
+  },
+  {
+    "k": 78,
+    "n": 232,
+    "candidate_pairs_tested": 6084,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        78,
+        155
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 229
+  },
+  {
+    "k": 80,
+    "n": 238,
+    "candidate_pairs_tested": 6400,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        80,
+        159
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 235
+  },
+  {
+    "k": 82,
+    "n": 244,
+    "candidate_pairs_tested": 6724,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        82,
+        163
+      ]
+    ],
+    "valid_two_hole_sets": [
+      [
+        82,
+        163
+      ]
+    ],
+    "formula_value": 242
+  },
+  {
+    "k": 84,
+    "n": 250,
+    "candidate_pairs_tested": 7056,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        84,
+        167
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 247
+  },
+  {
+    "k": 86,
+    "n": 256,
+    "candidate_pairs_tested": 7396,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        86,
+        171
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 253
+  },
+  {
+    "k": 88,
+    "n": 262,
+    "candidate_pairs_tested": 7744,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        88,
+        175
+      ]
+    ],
+    "valid_two_hole_sets": [
+      [
+        88,
+        175
+      ]
+    ],
+    "formula_value": 260
+  },
+  {
+    "k": 90,
+    "n": 268,
+    "candidate_pairs_tested": 8100,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        90,
+        179
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 265
+  },
+  {
+    "k": 92,
+    "n": 274,
+    "candidate_pairs_tested": 8464,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        92,
+        183
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 271
+  },
+  {
+    "k": 94,
+    "n": 280,
+    "candidate_pairs_tested": 8836,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        94,
+        187
+      ]
+    ],
+    "valid_two_hole_sets": [
+      [
+        94,
+        187
+      ]
+    ],
+    "formula_value": 278
+  },
+  {
+    "k": 96,
+    "n": 286,
+    "candidate_pairs_tested": 9216,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        96,
+        191
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 283
+  },
+  {
+    "k": 98,
+    "n": 292,
+    "candidate_pairs_tested": 9604,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        98,
+        195
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 289
+  },
+  {
+    "k": 100,
+    "n": 298,
+    "candidate_pairs_tested": 10000,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        100,
+        199
+      ]
+    ],
+    "valid_two_hole_sets": [
+      [
+        100,
+        199
+      ]
+    ],
+    "formula_value": 296
+  },
+  {
+    "k": 102,
+    "n": 304,
+    "candidate_pairs_tested": 10404,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        102,
+        203
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 301
+  },
+  {
+    "k": 104,
+    "n": 310,
+    "candidate_pairs_tested": 10816,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        104,
+        207
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 307
+  },
+  {
+    "k": 106,
+    "n": 316,
+    "candidate_pairs_tested": 11236,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        106,
+        211
+      ]
+    ],
+    "valid_two_hole_sets": [
+      [
+        106,
+        211
+      ]
+    ],
+    "formula_value": 314
+  },
+  {
+    "k": 108,
+    "n": 322,
+    "candidate_pairs_tested": 11664,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        108,
+        215
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 319
+  },
+  {
+    "k": 110,
+    "n": 328,
+    "candidate_pairs_tested": 12100,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        110,
+        219
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 325
+  },
+  {
+    "k": 112,
+    "n": 334,
+    "candidate_pairs_tested": 12544,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        112,
+        223
+      ]
+    ],
+    "valid_two_hole_sets": [
+      [
+        112,
+        223
+      ]
+    ],
+    "formula_value": 332
+  },
+  {
+    "k": 114,
+    "n": 340,
+    "candidate_pairs_tested": 12996,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        114,
+        227
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 337
+  },
+  {
+    "k": 116,
+    "n": 346,
+    "candidate_pairs_tested": 13456,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        116,
+        231
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 343
+  },
+  {
+    "k": 118,
+    "n": 352,
+    "candidate_pairs_tested": 13924,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        118,
+        235
+      ]
+    ],
+    "valid_two_hole_sets": [
+      [
+        118,
+        235
+      ]
+    ],
+    "formula_value": 350
+  },
+  {
+    "k": 120,
+    "n": 358,
+    "candidate_pairs_tested": 14400,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        120,
+        239
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 355
+  },
+  {
+    "k": 122,
+    "n": 364,
+    "candidate_pairs_tested": 14884,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        122,
+        243
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 361
+  },
+  {
+    "k": 124,
+    "n": 370,
+    "candidate_pairs_tested": 15376,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        124,
+        247
+      ]
+    ],
+    "valid_two_hole_sets": [
+      [
+        124,
+        247
+      ]
+    ],
+    "formula_value": 368
+  },
+  {
+    "k": 126,
+    "n": 376,
+    "candidate_pairs_tested": 15876,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        126,
+        251
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 373
+  },
+  {
+    "k": 128,
+    "n": 382,
+    "candidate_pairs_tested": 16384,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        128,
+        255
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 379
+  },
+  {
+    "k": 130,
+    "n": 388,
+    "candidate_pairs_tested": 16900,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        130,
+        259
+      ]
+    ],
+    "valid_two_hole_sets": [
+      [
+        130,
+        259
+      ]
+    ],
+    "formula_value": 386
+  },
+  {
+    "k": 132,
+    "n": 394,
+    "candidate_pairs_tested": 17424,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        132,
+        263
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 391
+  },
+  {
+    "k": 134,
+    "n": 400,
+    "candidate_pairs_tested": 17956,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        134,
+        267
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 397
+  },
+  {
+    "k": 136,
+    "n": 406,
+    "candidate_pairs_tested": 18496,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        136,
+        271
+      ]
+    ],
+    "valid_two_hole_sets": [
+      [
+        136,
+        271
+      ]
+    ],
+    "formula_value": 404
+  },
+  {
+    "k": 138,
+    "n": 412,
+    "candidate_pairs_tested": 19044,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        138,
+        275
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 409
+  },
+  {
+    "k": 140,
+    "n": 418,
+    "candidate_pairs_tested": 19600,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        140,
+        279
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 415
+  },
+  {
+    "k": 142,
+    "n": 424,
+    "candidate_pairs_tested": 20164,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        142,
+        283
+      ]
+    ],
+    "valid_two_hole_sets": [
+      [
+        142,
+        283
+      ]
+    ],
+    "formula_value": 422
+  },
+  {
+    "k": 144,
+    "n": 430,
+    "candidate_pairs_tested": 20736,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        144,
+        287
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 427
+  },
+  {
+    "k": 146,
+    "n": 436,
+    "candidate_pairs_tested": 21316,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        146,
+        291
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 433
+  },
+  {
+    "k": 148,
+    "n": 442,
+    "candidate_pairs_tested": 21904,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        148,
+        295
+      ]
+    ],
+    "valid_two_hole_sets": [
+      [
+        148,
+        295
+      ]
+    ],
+    "formula_value": 440
+  },
+  {
+    "k": 150,
+    "n": 448,
+    "candidate_pairs_tested": 22500,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        150,
+        299
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 445
+  },
+  {
+    "k": 152,
+    "n": 454,
+    "candidate_pairs_tested": 23104,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        152,
+        303
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 451
+  },
+  {
+    "k": 154,
+    "n": 460,
+    "candidate_pairs_tested": 23716,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        154,
+        307
+      ]
+    ],
+    "valid_two_hole_sets": [
+      [
+        154,
+        307
+      ]
+    ],
+    "formula_value": 458
+  },
+  {
+    "k": 156,
+    "n": 466,
+    "candidate_pairs_tested": 24336,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        156,
+        311
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 463
+  },
+  {
+    "k": 158,
+    "n": 472,
+    "candidate_pairs_tested": 24964,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        158,
+        315
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 469
+  },
+  {
+    "k": 160,
+    "n": 478,
+    "candidate_pairs_tested": 25600,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        160,
+        319
+      ]
+    ],
+    "valid_two_hole_sets": [
+      [
+        160,
+        319
+      ]
+    ],
+    "formula_value": 476
+  },
+  {
+    "k": 162,
+    "n": 484,
+    "candidate_pairs_tested": 26244,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        162,
+        323
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 481
+  },
+  {
+    "k": 164,
+    "n": 490,
+    "candidate_pairs_tested": 26896,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        164,
+        327
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 487
+  },
+  {
+    "k": 166,
+    "n": 496,
+    "candidate_pairs_tested": 27556,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        166,
+        331
+      ]
+    ],
+    "valid_two_hole_sets": [
+      [
+        166,
+        331
+      ]
+    ],
+    "formula_value": 494
+  },
+  {
+    "k": 168,
+    "n": 502,
+    "candidate_pairs_tested": 28224,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        168,
+        335
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 499
+  },
+  {
+    "k": 170,
+    "n": 508,
+    "candidate_pairs_tested": 28900,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        170,
+        339
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 505
+  },
+  {
+    "k": 172,
+    "n": 514,
+    "candidate_pairs_tested": 29584,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        172,
+        343
+      ]
+    ],
+    "valid_two_hole_sets": [
+      [
+        172,
+        343
+      ]
+    ],
+    "formula_value": 512
+  },
+  {
+    "k": 174,
+    "n": 520,
+    "candidate_pairs_tested": 30276,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        174,
+        347
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 517
+  },
+  {
+    "k": 176,
+    "n": 526,
+    "candidate_pairs_tested": 30976,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        176,
+        351
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 523
+  },
+  {
+    "k": 178,
+    "n": 532,
+    "candidate_pairs_tested": 31684,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        178,
+        355
+      ]
+    ],
+    "valid_two_hole_sets": [
+      [
+        178,
+        355
+      ]
+    ],
+    "formula_value": 530
+  },
+  {
+    "k": 180,
+    "n": 538,
+    "candidate_pairs_tested": 32400,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        180,
+        359
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 535
+  },
+  {
+    "k": 182,
+    "n": 544,
+    "candidate_pairs_tested": 33124,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        182,
+        363
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 541
+  },
+  {
+    "k": 184,
+    "n": 550,
+    "candidate_pairs_tested": 33856,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        184,
+        367
+      ]
+    ],
+    "valid_two_hole_sets": [
+      [
+        184,
+        367
+      ]
+    ],
+    "formula_value": 548
+  },
+  {
+    "k": 186,
+    "n": 556,
+    "candidate_pairs_tested": 34596,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        186,
+        371
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 553
+  },
+  {
+    "k": 188,
+    "n": 562,
+    "candidate_pairs_tested": 35344,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        188,
+        375
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 559
+  },
+  {
+    "k": 190,
+    "n": 568,
+    "candidate_pairs_tested": 36100,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        190,
+        379
+      ]
+    ],
+    "valid_two_hole_sets": [
+      [
+        190,
+        379
+      ]
+    ],
+    "formula_value": 566
+  },
+  {
+    "k": 192,
+    "n": 574,
+    "candidate_pairs_tested": 36864,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        192,
+        383
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 571
+  },
+  {
+    "k": 194,
+    "n": 580,
+    "candidate_pairs_tested": 37636,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        194,
+        387
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 577
+  },
+  {
+    "k": 196,
+    "n": 586,
+    "candidate_pairs_tested": 38416,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        196,
+        391
+      ]
+    ],
+    "valid_two_hole_sets": [
+      [
+        196,
+        391
+      ]
+    ],
+    "formula_value": 584
+  },
+  {
+    "k": 198,
+    "n": 592,
+    "candidate_pairs_tested": 39204,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        198,
+        395
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 589
+  },
+  {
+    "k": 200,
+    "n": 598,
+    "candidate_pairs_tested": 40000,
+    "two_hole_candidates_after_steps1_2": [
+      [
+        200,
+        399
+      ]
+    ],
+    "valid_two_hole_sets": [],
+    "formula_value": 595
+  }
+]
