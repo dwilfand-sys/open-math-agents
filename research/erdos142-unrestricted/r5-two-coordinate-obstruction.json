@@ -1,0 +1,57 @@
+[
+  {
+    "n": 117,
+    "h": 104,
+    "window": [
+      1,
+      6,
+      11,
+      16,
+      21
+    ],
+    "condition": [
+      6,
+      11
+    ],
+    "pair_probability": "22470673/68390764",
+    "triple_probability": "359986992/1932039083",
+    "positive_violation": "340709887/7728156332",
+    "conditional_window_sum": "10497454083/2539186049",
+    "valid_cap": 4,
+    "remainder_count_distribution": {
+      "59": "551368/1442897",
+      "60": "625332/1442897",
+      "61": "236406/1442897",
+      "62": "29791/1442897"
+    },
+    "independent_convolution_matches": true
+  },
+  {
+    "n": 118,
+    "h": 98,
+    "window": [
+      1,
+      6,
+      11,
+      16,
+      21
+    ],
+    "condition": [
+      6,
+      11
+    ],
+    "pair_probability": "4533649/13859748",
+    "triple_probability": "46143509/249475464",
+    "positive_violation": "1335167/31184433",
+    "conditional_window_sum": "168552032/40802841",
+    "valid_cap": 4,
+    "remainder_count_distribution": {
+      "54": "676/59049",
+      "55": "8294/59049",
+      "56": "37907/78732",
+      "57": "36685/118098",
+      "58": "13225/236196"
+    },
+    "independent_convolution_matches": true
+  }
+]
