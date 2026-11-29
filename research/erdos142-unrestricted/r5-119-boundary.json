@@ -1,0 +1,10 @@
+{
+  "n": 119,
+  "k": 71,
+  "windows": 18610,
+  "status": 1,
+  "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+  "seconds": 45.12458984799741,
+  "nodes": null,
+  "certificate": false
+}
