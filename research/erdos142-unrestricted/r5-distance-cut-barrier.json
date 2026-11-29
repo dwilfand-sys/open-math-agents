@@ -1,0 +1,28 @@
+[
+  {
+    "n": 117,
+    "k": 69,
+    "fractional_total": "69",
+    "max_mass_in_any_k_subset": "4677/113",
+    "radius6_cut_rhs": 62,
+    "radius26_cut_rhs": 42,
+    "first_radius_not_guaranteed_to_pass": 27,
+    "radius6_ball": "1490490710402421",
+    "all_k_subsets": "1868821615603590347658579655281975",
+    "ball_fraction": "5459672931877/6845500423456374899848277125575",
+    "ball_fraction_decimal": 7.975564376811982e-19
+  },
+  {
+    "n": 118,
+    "k": 70,
+    "fractional_total": "70",
+    "max_mass_in_any_k_subset": "1154/27",
+    "radius6_cut_rhs": 63,
+    "radius26_cut_rhs": 43,
+    "first_radius_not_guaranteed_to_pass": 27,
+    "radius6_ball": "1629894781543197",
+    "all_k_subsets": "3150299294874623728910177133189615",
+    "ball_fraction": "41792173885723/80776904996785223818209670081785",
+    "ball_fraction_decimal": 5.173777565182308e-19
+  }
+]
