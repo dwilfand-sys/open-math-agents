@@ -1,0 +1,24 @@
+[
+  {
+    "n": 117,
+    "variables": 234136,
+    "global_pair_equalities": 6328,
+    "conditioned_ap_inequalities": 16069,
+    "windows": 1653,
+    "status": 1,
+    "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+    "seconds": 45.37464137999632,
+    "exact_certificate": false
+  },
+  {
+    "n": 118,
+    "variables": 227920,
+    "global_pair_equalities": 6216,
+    "conditioned_ap_inequalities": 16110,
+    "windows": 1682,
+    "status": 1,
+    "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+    "seconds": 45.18309262100229,
+    "exact_certificate": false
+  }
+]
