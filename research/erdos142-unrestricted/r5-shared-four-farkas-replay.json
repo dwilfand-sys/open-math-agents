@@ -1,0 +1,16 @@
+[
+  {
+    "n": 117,
+    "equations": 867,
+    "nonnegative_coefficients_checked": 1147,
+    "negative_rhs": "-63274057/136781528",
+    "all_checks_passed": true
+  },
+  {
+    "n": 118,
+    "equations": 2525,
+    "nonnegative_coefficients_checked": 3348,
+    "negative_rhs": "-6568805/9239832",
+    "all_checks_passed": true
+  }
+]

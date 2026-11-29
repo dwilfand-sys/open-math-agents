@@ -1,0 +1,24 @@
+[
+  {
+    "n": 117,
+    "windows": 1653,
+    "types": 1653,
+    "variables": 51243,
+    "equations": 34143,
+    "status": 0,
+    "seconds": 14.857970042998204,
+    "exact_rational_replay": false,
+    "numeric_max_residual": 5.788286516761332e-13
+  },
+  {
+    "n": 118,
+    "windows": 1682,
+    "types": 1682,
+    "variables": 52142,
+    "equations": 34742,
+    "status": 0,
+    "seconds": 14.622725879999052,
+    "exact_rational_replay": false,
+    "numeric_max_residual": 1.9706181131340372e-12
+  }
+]
