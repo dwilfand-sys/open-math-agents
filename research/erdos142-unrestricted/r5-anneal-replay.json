@@ -1,0 +1,30 @@
+[
+  {
+    "n": 117,
+    "cardinality": 69,
+    "violating_progressions": [
+      [
+        10,
+        35,
+        60,
+        85,
+        110
+      ]
+    ],
+    "valid_AP_free_witness": false
+  },
+  {
+    "n": 118,
+    "cardinality": 70,
+    "violating_progressions": [
+      [
+        10,
+        35,
+        60,
+        85,
+        110
+      ]
+    ],
+    "valid_AP_free_witness": false
+  }
+]
